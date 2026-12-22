@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://byprojectprod.com/sitemap.xml

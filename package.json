@@ -1,0 +1,10 @@
+{
+  "name": "projectprod-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Project Prod website - static, self-hosted build",
+  "scripts": {
+    "dev": "npx --yes serve@14 . -l 3000",
+    "start": "npx --yes serve@14 . -l 3000"
+  }
+}

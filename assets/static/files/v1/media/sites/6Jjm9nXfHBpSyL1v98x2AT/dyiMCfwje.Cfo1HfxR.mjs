@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime.CsN_8e7u.mjs";import{N as t,Y as n}from"./framer.BCESo2fk.mjs";var r,i,a;function o(){return(o=e((()=>{n(),t.loadFonts([]),r=[{explicitInter:!0,fonts:[]}],i=[`.framer-XrG9p .framer-styles-preset-q87aou {  }`],a=`framer-XrG9p`})))()}export{o as i,i as n,r,a as t};
