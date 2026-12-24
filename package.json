@@ -1,8 +1,8 @@
 {
   "name": "projectprod-site",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Project Prod website - static, self-hosted build",
+  "description": "Project Prod website - standalone, optimized static build for Vercel",
   "scripts": {
     "dev": "npx --yes serve@14 . -l 3000",
     "start": "npx --yes serve@14 . -l 3000"
